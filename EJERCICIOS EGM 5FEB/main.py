@@ -1,4 +1,4 @@
-from MENU.principal import menuPrincipal
+from menu.principal import menuPrincipal
 
 def main():
     menuPrincipal()
